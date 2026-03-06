@@ -1,0 +1,45 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#1172d3;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav{
+background:#2b1e1e;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+padding:10px;
+margin:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+}
+
+section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#1e3a8a;
+color:white;
+text-align:center;
+padding:20px;
+}
